@@ -705,3 +705,13 @@ Austin authorizes scan-based estimates and iteration (2026-09-24).
 | AW3-STIFF | Long-side tongue 0.8 thicker inside, seam up to 0.3 below the LCD board (1.4 tall); clear of board and Pico in the model | Choice, cad/wedgie_plus_base.py |
 | AW3-ASK | Black Atomic Wedgie base, RP2040-Plus, no battery; hold better with already printed lids; no new lid | Austin, 2026-11-10 |
 | AW3-SLOT | Wedgie Plus battery slot 1.8 deep (was 1.0), 1.2 end wall left below the seam; cuts through the tongue there, lid skin covers it | Austin asked a little deeper, 2026-11-10; depth a choice |
+
+### BAT2: bigger battery beside the stack (Austin, 2026-12-15)
+
+| Row | Value | Source |
+|---|---|---|
+| BAT2-ASK | Atomic Wedgie for a bigger battery that will not wedge between the boards. It sits along the long edge that is at the bottom when the joystick is on the left and the buttons on the right (the −x side, RESET side), tucked under the LCD board's overhang, against the Pico. New base and new lid; not much bulkier | Austin, 2026-12-15; photos `measurements/2026-12-15-BAT2-placement-*.jpg` |
+| BAT2-L | Battery length, taped wire end included: 52.26 | cal 2026-12-15, `measurements/2026-12-15-cal-BAT2-L-battery-length-1.jpg` |
+| BAT2-T | Battery thickness: 7.42 | cal 2026-12-15, `measurements/2026-12-15-cal-BAT2-T-battery-thickness-1.jpg` |
+| BAT2-ACROSS | Across the Pico end and the battery beside it: 1.1010 in = 27.97 (caliper in inch mode). Not clear from the photo whether the far jaw sits on the Pico board edge or the header | cal 2026-12-15, `measurements/2026-12-15-cal-BAT2-ACROSS-pico-plus-battery-1.jpg` |
+| BAT2-W | Battery width (the third size): not measured yet | asked 2026-12-15 |

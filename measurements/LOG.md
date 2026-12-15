@@ -60,3 +60,10 @@ contact frames, ambiguous shared height datum, slight digit differences,
 and the suspect USB segmentation. Recorded values were preserved rather
 than silently replaced from ambiguous photographs. Derived centre-offset
 rows SC1/BC1/JC1/JC2 come from the existing analysis JSON.
+
+## 2026-12-15 BAT2 bigger battery
+
+Nine photos from Austin: six of where the battery sits (`BAT2-placement-*`),
+three caliper frames (`cal-BAT2-*`). Read by Claude: length 52.26 mm,
+thickness 7.42 mm, across Pico plus battery 1.1010 in (27.97 mm). Battery
+width not in the set. Rows BAT2-* in MEASUREMENTS.md.

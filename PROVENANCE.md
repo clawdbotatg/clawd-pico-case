@@ -567,3 +567,4 @@ no outside inputs.
 2026-10-09 RESET button v3 final (cad/aw_reset_v3.py). Original geometry.
 2026-11-10 Wedgie v2 base / AW3 (cad/wedgie_v2_base.py): AW2 with wider, deeper catches and a stiffer long-side tongue. Austin's ask. Original geometry, no outside inputs.
 2026-11-10 Rename: Wedgie v2 base / AW3 is now the Wedgie Plus base (cad/wedgie_plus_base.py, stl/wedgie-plus/wedgie-plus-base.stl). Austin's name. Same geometry.
+2026-12-15 BAT2 battery measurements and placement photos (Austin's battery, his caliper, his photos). No geometry yet.
