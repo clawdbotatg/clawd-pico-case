@@ -70,3 +70,7 @@ width not in the set. Rows BAT2-* in MEASUREMENTS.md.
 
 Two more frames, battery width: 13.16 (flat, across the big face) and 12.52
 (on edge). Row BAT2-W.
+
+BAT2 first print, four photos from Austin (`2026-12-15-BAT2-print1-*`): LCD
+board stuck in the lid, joystick cap off centre. No caliper readings. Rows
+BAT2-RESULT-1, BAT2-FIX-LEN.

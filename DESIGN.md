@@ -299,3 +299,11 @@ It lies along one long side, under the LCD board's overhang, against the Pico.
 
 Open risks: the 55° underside may print rough; that side's tongue is now
 stiff, so the lid may be harder to snap on; the ledge is 1.4 wide.
+
+### BAT2 fix: length (2026-12-15)
+
+The first BAT2 print was 0.5 too short inside (52.1) because the script ran
+the v1.3 shorten twice. The LCD board jammed in the lid. Now 52.6, the same as
+v1.9. A check (`inside_length_as_v1_3`) guards it. No extra play was added and
+the joystick hole was not moved: both are the proven v1.9 lid once the length
+is right. Rows BAT2-RESULT-1, BAT2-FIX-LEN.

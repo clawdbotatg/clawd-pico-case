@@ -8,8 +8,8 @@ the Pico, on the floor. New base and new lid:
   leans in over the battery to a ledge under the LCD board edge instead;
 - the floor under the battery is FLOOR_DROP lower, to make room for the ledge;
 - a wire channel runs along the inside of the button-end wall to the plug slot;
-- the inside is 52.1 long and the battery 52.26, so the button-end wall has a
-  pocket CHAN_D deep at the battery's end, base and lid.
+- the inside is 52.6 long and the battery 52.26, so the button-end wall has a
+  pocket CHAN_D deep at the battery's end, base and lid, for the wires to turn.
 Everything else is the Wedgie Plus base and the v1.9 lid, cut at x=XS and
 pulled apart. Rows BAT2-* in MEASUREMENTS. Run: .venv/bin/python cad/bat2_case.py
 """
@@ -148,7 +148,7 @@ def lid(yr):
 
 def main():
     STL.mkdir(parents=True,exist_ok=True)
-    L.W.shorten()
+    # No W.shorten() here: WP.base() does it. The first print ran it twice (BAT2-FIX-LEN).
     b,b0,yr=base()
     l,l0=lid(yr)
     bat=battery();hw=M.hat()+M.pico()
@@ -168,7 +168,7 @@ def main():
         battery_clear_of_lid=J.overlap(l,bat)<1e-5,
         battery_clear_of_boards=J.overlap(hw,bat)<1e-5,
         boards_clear_of_base=J.overlap(b,hw)<1e-5,
-        boards_clear_of_lid=J.overlap(l,hw)<=J.overlap(l0,hw)+1e-5,
+        boards_clear_of_lid=J.overlap(l,hw)<=J.overlap(l0,hw)+1e-5,  # v1.9 itself overlaps the model board 0.2 at the USB end (V1.3-SHORTEN); length is checked below
         lid_base_touch_no_more_than_before=J.overlap(b,l)<=J.overlap(b0,l0)+1e-4,
         ledge_under_board_1mm=LEDGE_X>=1.0,
         ledge_starts_above_tongue=Z_LEAN>Z_TONGUE,
@@ -176,6 +176,7 @@ def main():
         lid_skin_over_lean_1mm=lid_skin>=1.0,
         lid_same_above_shoulder=abs(vol(l & above)-vol(l0 & above))<1e-3,
         lid_same_height_and_length=abs(lb.max.Z-lb0.max.Z)<1e-6 and abs(lb.size.Y-lb0.size.Y)<1e-6,
+        inside_length_as_v1_3=abs((M.IY1-M.IY0)-(P.L1+2*P.CLEAR-L.W.SHORTEN))<1e-6,  # BAT2-FIX-LEN
         only_wider_on_battery_side=abs(lb.max.X-lb0.max.X)<1e-6 and abs((lb0.min.X-lb.min.X)-BAY_W)<1e-3,
         reset_cap_clear=J.overlap(b,A.cap())<1e-5,
         battery_spare_length=round(M.IY1-.05-(M.IY0-CHAN_D+CLEAR)-BAT_L,2)>=1.0,
