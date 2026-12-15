@@ -67,3 +67,6 @@ Nine photos from Austin: six of where the battery sits (`BAT2-placement-*`),
 three caliper frames (`cal-BAT2-*`). Read by Claude: length 52.26 mm,
 thickness 7.42 mm, across Pico plus battery 1.1010 in (27.97 mm). Battery
 width not in the set. Rows BAT2-* in MEASUREMENTS.md.
+
+Two more frames, battery width: 13.16 (flat, across the big face) and 12.52
+(on edge). Row BAT2-W.

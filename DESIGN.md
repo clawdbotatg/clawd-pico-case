@@ -275,3 +275,27 @@ bigger lever is stiffness: the long-side tongue is 0.8 thicker on the inside
 from the seam to 0.3 below the LCD board, so it bends less and the catches
 press harder. The wire slot goes 1.8 deep (was 1.0), leaving 1.2 of end wall. Ends left alone (the Pico goes in USB end first). Slot, RESET
 and BOOT as AW2. A test.
+
+## BAT2: bigger battery beside the stack (2026-12-15, test)
+
+Austin's bigger battery (52.26 × 13.16 × 7.42) will not go between the boards.
+It lies along one long side, under the LCD board's overhang, against the Pico.
+
+- **Widen one side only, lower part only.** The battery is lower than the LCD
+  board, so the extra 4.61 is needed only below it. The lid slopes back in at
+  45° to the old wall. Top face, height and length are unchanged. Reason:
+  Austin asked for not much more bulk.
+- **Ledge instead of the rail.** The base rail that the LCD board sits on is
+  where the battery goes. Without support there, pressing the bottom button
+  would tilt the stack onto the battery and the RESET plunger. The base wall
+  leans in over the battery to a ledge under the board edge. 55° from
+  vertical and a 0.6 lower floor, because at 45° the ledge does not reach the
+  board over a 13.16 battery.
+- **Wire channel and end pocket** in the button-end wall: the inside is
+  shorter than the battery, and the wires have to get to the plug slot.
+- **Built by cutting the Wedgie Plus base and v1.9 lid at one plane and
+  pulling them apart**, so catches, ribs, holes and the top are the tested
+  ones.
+
+Open risks: the 55° underside may print rough; that side's tongue is now
+stiff, so the lid may be harder to snap on; the ledge is 1.4 wide.
