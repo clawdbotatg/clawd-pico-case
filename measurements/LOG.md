@@ -74,3 +74,5 @@ Two more frames, battery width: 13.16 (flat, across the big face) and 12.52
 BAT2 first print, four photos from Austin (`2026-12-15-BAT2-print1-*`): LCD
 board stuck in the lid, joystick cap off centre. No caliper readings. Rows
 BAT2-RESULT-1, BAT2-FIX-LEN.
+
+2026-12-16: three caliper frames of the small battery plug (`cal-PLUG-*`): 4.15, 4.12, 3.11. Row PLUG-1.
