@@ -571,3 +571,4 @@ no outside inputs.
 2026-12-15 BAT2 battery width photos (Austin). BAT2 case, base and lid (cad/bat2_case.py): Wedgie Plus base and v1.9 lid cut and widened on one side for the bigger battery. Austin's ask. Original geometry, no outside inputs. Claude.
 2026-12-15 BAT2 first print feedback and photos (Austin). Fix in cad/bat2_case.py: the USB end was shortened twice; now once, as v1.9. No outside inputs. Claude.
 2026-12-16 Two battery seller pictures from Austin (801350, PL 102050): outside sizes only, for a concept render of a bigger-battery case. No geometry in cad/. Claude.
+2026-12-16 YDL 103450 2000 mAh battery: outside sizes from the seller's datasheet and product page (link from Austin). Dimensions only, for concept shapes. Seller's STEP model not opened. Claude.
