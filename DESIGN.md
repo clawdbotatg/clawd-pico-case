@@ -307,3 +307,9 @@ the v1.3 shorten twice. The LCD board jammed in the lid. Now 52.6, the same as
 v1.9. A check (`inside_length_as_v1_3`) guards it. No extra play was added and
 the joystick hole was not moved: both are the proven v1.9 lid once the length
 is right. Rows BAT2-RESULT-1, BAT2-FIX-LEN.
+
+### BAT3: battery never underneath (2026-12-16)
+
+RESET and BOOT are on the bottom and must stay reachable for boot select, so
+a battery cannot go under the Pico. Bigger batteries go beside the stack.
+Austin's rule. Row BAT3-NO-UNDER.
