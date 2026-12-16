@@ -313,3 +313,23 @@ is right. Rows BAT2-RESULT-1, BAT2-FIX-LEN.
 RESET and BOOT are on the bottom and must stay reachable for boot select, so
 a battery cannot go under the Pico. Bigger batteries go beside the stack.
 Austin's rule. Row BAT3-NO-UNDER.
+
+### Desk Wedgie (2026-12-16, test, not printed)
+
+Austin's idea and sketches: the battery is the stand, the Wedgie sits on it
+tilted back 20 degrees. He chose concept 4 (flat stand, sloped front, no lip
+round the case).
+
+- The lid is the v1.9 lid, unchanged. The middle is the Wedgie Plus base and
+  still prints floor down, so the lid joint is the proven one.
+- The middle clicks to the stand with two snap fingers and a boss on a foot.
+  The fingers lie in the print plane, so the load runs along the layers.
+  Reason: Austin wants no glue, and a fused middle+stand would have to print
+  standing up with supports.
+- The stand is flat on top so it prints upside down with no bridges.
+- The battery goes in from below; a dovetail door slides in from the back.
+- Bottom buttons stay free (BAT3-NO-UNDER); the wire is inside all the way.
+
+Open risks: the snap fingers and the door fit are new and only a print proves
+them. Pressing the buttons hard with nothing holding the stand will tip it:
+it is light. Rows DESK-*.

@@ -573,3 +573,4 @@ no outside inputs.
 2026-12-16 Two battery seller pictures from Austin (801350, PL 102050): outside sizes only, for a concept render of a bigger-battery case. No geometry in cad/. Claude.
 2026-12-16 YDL 103450 2000 mAh battery: outside sizes from the seller's datasheet and product page (link from Austin). Dimensions only, for concept shapes. Seller's STEP model not opened. Claude.
 2026-12-16 Desk Wedgie idea and two hand sketches (Austin drew them in this session). Four concept shapes from his sketches and the BAT4 battery sizes. No outside inputs. Claude.
+2026-12-16 Desk Wedgie test design (cad/desk_wedgie.py): Wedgie Plus base with a snap foot, a battery stand, a sliding door, a battery test block. From Austin's sketches, the BAT4 datasheet sizes and the PLUG-1 caliper readings. Original geometry, no outside inputs. Claude.
