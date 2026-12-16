@@ -47,6 +47,7 @@ FROOT=2.0       # DESK-JOINT: finger starts this far up inside the case's bottom
 FLEX=ENG+.3     # DESK-JOINT: room behind the finger to bend
 FGAP=.5         # DESK-JOINT: slit on the hook side of the finger (wide enough not to fuse on the bed)
 FIT=.2          # = S.GAP, the sliding fit already proven between lid and base
+JFIT=.3         # DESK-JOINT: fit of fingers and boss in the roof; the roof's top is on the bed, where holes print tight
 FINGER_Y=(11.5,41.5)  # DESK-JOINT: finger centres along the case, hooks facing outward
 BOSS_Y=(15.5,37.5)    # DESK-JOINT: boss between the fingers
 BOSS_D=1.6      # DESK-JOINT: boss depth into the roof
@@ -138,12 +139,12 @@ def finger_slits(loc,yf,sgn):
 def finger_hole(loc,yf,sgn):
     """What the stand's roof must leave free for one finger: a slot it passes through bent, and the pocket the hook springs into."""
     yi,yo=yf-sgn*FT/2,yf+sgn*FT/2
-    a=sorted((yi-sgn*FLEX,yo+sgn*FIT))
-    through=cb(loc,0,30,a[0],a[1],M.Z_BOTTOM-FIT,S.SEAM+FIT)
+    a=sorted((yi-sgn*FLEX,yo+sgn*JFIT))
+    through=cb(loc,0,30,a[0],a[1],M.Z_BOTTOM-JFIT,S.SEAM+JFIT)
     xo=wx(loc,yo);s=-sgn
-    pocket=M.wedge_x([(xo-s*.01,H-LEDGE),(xo+s*(ENG+.3),H-LEDGE),(xo+s*(ENG+.3),-1),(xo-s*.01,-1)],-BIG,BIG) & cb(loc,0,30,-BIG,BIG,M.Z_BOTTOM-FIT,S.SEAM+FIT)
+    pocket=M.wedge_x([(xo-s*.01,H-LEDGE),(xo+s*(ENG+.3),H-LEDGE),(xo+s*(ENG+.3),-1),(xo-s*.01,-1)],-BIG,BIG) & cb(loc,0,30,-BIG,BIG,M.Z_BOTTOM-JFIT,S.SEAM+JFIT)
     # lead-in on the roof's top edge, hook side
-    lead=M.wedge_x([(xo-s*.01,H+.01),(xo+s*(ENG+.1),H+.01),(xo-s*.01,H-ENG-.1)],-BIG,BIG) & cb(loc,0,30,-BIG,BIG,M.Z_BOTTOM-FIT,S.SEAM+FIT)
+    lead=M.wedge_x([(xo-s*.01,H+.01),(xo+s*(ENG+.1),H+.01),(xo-s*.01,H-ENG-.1)],-BIG,BIG) & cb(loc,0,30,-BIG,BIG,M.Z_BOTTOM-JFIT,S.SEAM+JFIT)
     return (through+pocket+lead) & slab(Z_CAV-.01,H+.02)
 
 def wire_way(loc):
@@ -171,7 +172,7 @@ def build():
     for f in fingers:mid+=f
     mid+=boss(loc)
     mid-=wire_way(loc)
-    st=stand_body()-back_wall_gap()-bump_grooves()-boss(loc,FIT)-wire_way(loc)
+    st=stand_body()-back_wall_gap()-bump_grooves()-boss(loc,JFIT)-wire_way(loc)
     for y,s in zip(FINGER_Y,(-1,1)):st-=finger_hole(loc,y,s)
     d=door()
     bat=Pos(0,DEPTH/2,Z_BAT+BAT_T/2)*Box(BAT_L,BAT_W,BAT_T)
