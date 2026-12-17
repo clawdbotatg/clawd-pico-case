@@ -1,4 +1,4 @@
-"""Desk Wedgie (Austin, 2026-12-16). TEST. The battery is the stand.
+"""Atomic Wedgie 2000 (Austin's name; was "Desk Wedgie"), 2026-12-16. TEST. The battery is the stand.
 The normal Wedgie stands on a flat stand, tilted back, like an old monitor
 (Austin's sketches, version 4 of the concepts). The YDL 103450 battery lies
 flat in the stand. Four printed parts plus a test block:
@@ -25,7 +25,7 @@ A=WP.A
 L,M,S,P,J,V=WP.L,WP.M,WP.S,WP.P,WP.J,WP.V
 
 ROOT=WP.ROOT
-STL=ROOT/'stl/desk-wedgie'
+STL=ROOT/'stl/atomic-wedgie-2000'  # Austin's name, 2026-12-16
 BIG=200
 
 BAT_T,BAT_W,BAT_L=10.0,34.0,52.0  # BAT4-SPEC: pack max thickness, width, length
@@ -218,10 +218,10 @@ def main():
         stand_roof_flat_for_printing=abs(st.bounding_box().max.Z-H)<1e-6,
         stand_as_long_as_case=abs(st.bounding_box().size.X-lid.bounding_box().size.X)<1e-6,
         case_over_the_stand=FRONT>0 and (loc*Pos(S.X0,0,M.Z_BOTTOM)).position.Y<DEPTH-5)
-    J.export(V.origin(mid_local),STL/'desk-middle.stl')
-    J.export(V.origin(Rot(180,0,0)*st),STL/'desk-stand.stl')
-    J.export(V.origin(Rot(180,0,0)*d),STL/'desk-door.stl')
-    J.export(V.origin(Box(BAT_L,BAT_W,BAT_T)),STL/'desk-battery-block.stl')
+    J.export(V.origin(mid_local),STL/'aw2000-middle.stl')
+    J.export(V.origin(Rot(180,0,0)*st),STL/'aw2000-stand.stl')
+    J.export(V.origin(Rot(180,0,0)*d),STL/'aw2000-door.stl')
+    J.export(V.origin(Box(BAT_L,BAT_W,BAT_T)),STL/'aw2000-battery-block.stl')
     allb=(st+lid).bounding_box()
     report=dict(checks=checks,passed=all(checks.values()),
         overall_mm=[round(v,2) for v in (allb.size.X,allb.size.Y,allb.size.Z)],stand_mm=[round(LEN,2),DEPTH,round(H,2)],
